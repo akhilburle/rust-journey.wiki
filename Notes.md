@@ -9,8 +9,8 @@ Page to store notes from days when I've learned something. Don't feel pressured 
 * and the unit type (), whose only possible value is an empty tuple: ()
 
 * > In Rust, the compiler guarantees that when you state that a value won’t change, it really won’t change. That means that when you’re reading 
->   and writing code, you don’t have to keep track of how and where a value might change. Your code is thus easier to reason through.
+  > and writing code, you don’t have to keep track of how and where a value might change. Your code is thus easier to reason through.
 
->   But mutability can be very useful. Variables are immutable only by default; as you did in Chapter 2, you can make them mutable by adding mut 
->   in front of the variable name. In addition to allowing this value to change, mut conveys intent to future readers of the code by indicating 
->   that other parts of the code will be changing this variable’s value.
+  > But mutability can be very useful. Variables are immutable only by default; as you did in Chapter 2, you can make them mutable by adding mut 
+  >   in front of the variable name. In addition to allowing this value to change, mut conveys intent to future readers of the code by indicating 
+  >   that other parts of the code will be changing this variable’s value.
