@@ -14,3 +14,7 @@ Page to store notes from days when I've learned something. Don't feel pressured 
   > But mutability can be very useful. Variables are immutable only by default; as you did in Chapter 2, you can make them mutable by adding mut 
   >   in front of the variable name. In addition to allowing this value to change, mut conveys intent to future readers of the code by indicating 
   >   that other parts of the code will be changing this variable’s value.
+* Mutable References:
+  * You cannot make more than 1 mutable reference of a variable within the same scope
+  * However, you can make as many immutable references as needed without a limit
+  * You also cannot make a mutable reference when an immutable reference exists
