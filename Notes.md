@@ -18,3 +18,4 @@ Page to store notes from days when I've learned something. Don't feel pressured 
   * You cannot make more than 1 mutable reference of a variable within the same scope
   * However, you can make as many immutable references as needed without a limit
   * You also cannot make a mutable reference when an immutable reference exists
+    * ```Note that a reference’s scope starts from where it is introduced and continues through the last time that reference is used. For instance, this code will compile because the last usage of the immutable references occurs before the mutable reference is introduced```
