@@ -21,7 +21,7 @@ Page to store notes from days when I've learned something. Don't feel pressured 
     * ```Note that a reference’s scope starts from where it is introduced and continues through the last time that reference is used. For instance, this code will compile because the last usage of the immutable references occurs before the mutable reference is introduced```
 
 ## 09/27/21 (Monday)
-*  
+*  To define a tuple struct, start with the struct keyword and the struct name followed by the types in the tuple. For example, here are definitions and usages of two tuple structs named Color and Point:
 ```
     struct Color(i32, i32, i32);
     struct Point(i32, i32, i32);
